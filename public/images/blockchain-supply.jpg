@@ -1,0 +1,5 @@
+<svg width="800" height="600" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#1e40af"/>
+  <text x="400" y="280" font-size="48" fill="white" text-anchor="middle" font-weight="bold">Blockchain Supply Chain</text>
+  <text x="400" y="340" font-size="24" fill="#93c5fd" text-anchor="middle">Java • Spring Boot • AWS • Kubernetes</text>
+</svg>
